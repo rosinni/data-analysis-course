@@ -4,7 +4,7 @@
 
 ## 🤔 Para pensar antes de leer
 
-Ya se sabe calcular sumas, promedios y conteos con pandas — `df["ventas"].sum()`, `df["cliente"].nunique()`, ese tipo de operaciones ya es terreno conocido. Pero saber calcular un número no es lo mismo que saber qué número calcular y por qué. Antes de abrir Power BI, conviene hacerse esta pregunta: si alguien tiene 30 segundos para tomar una decisión, ¿qué número se le muestra?
+Ya se sabe calcular sumas, promedios y conteos con pandas — `df["ventas"].sum()`, `df["cliente"].nunique()`, ese tipo de operaciones ya es terreno conocido. Pero saber calcular un número no es lo mismo que saber qué número calcular y por qué. Antes de cualquier cosa, conviene hacerse esta pregunta: si alguien tiene 30 segundos para tomar una decisión, ¿qué número se le muestra?
 
 ## ¿Qué vamos a ver hoy?
 
@@ -13,7 +13,6 @@ Ya se sabe calcular sumas, promedios y conteos con pandas — `df["ventas"].sum(
 - Cuatro indicadores de negocio: ventas totales, ticket promedio, cantidad de clientes y tasa de churn
 - Por qué nunca se interpreta un KPI de forma aislada
 - Qué debe responder un buen dashboard, antes de construir uno
-- Primeros pasos en Power BI Web
 
 ## Repaso rápido: de pandas a indicadores de negocio
 
