@@ -79,7 +79,7 @@ print(df.head())
 4  2026-02-02  Cliente_16      Alfajor         2              600
 ```
  
-Con este mismo dataset se van a calcular las cuatro métricas de la clase: primero a mano, sobre una muestra chica, y después sobre el archivo completo en Power BI. Esa segunda parte no es un capricho — con 300 filas, sumar y contar a mano ya deja de ser práctico. Ahí es exactamente donde una herramienta como Power BI (o, más adelante en el curso, pandas) empieza a justificarse: no porque el cálculo sea distinto, sino porque hacerlo a mano sobre un volumen real ya no es razonable.
+Con este mismo dataset se van a calcular las cuatro métricas de la clase: primero a mano, sobre una muestra chica, y después sobre el archivo completo en tableu. Esa segunda parte no es un capricho — con 300 filas, sumar y contar a mano ya deja de ser práctico. Ahí es exactamente donde una herramienta como Power BI (o, más adelante en el curso, pandas) empieza a justificarse: no porque el cálculo sea distinto, sino porque hacerlo a mano sobre un volumen real ya no es razonable.
  
 ## Las cuatro métricas de esta clase
  
